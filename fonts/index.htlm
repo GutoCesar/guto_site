@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog | Guto Ferraz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reflexões, comentários e contextos sobre cartuns e ilustrações.">
+
+  <!-- Fonte Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOPO: LOGO + SUBTÍTULO + BANNER -->
+  <header class="topo">
+    <div class="topo-esquerda">
+      <!-- Logo + Subtítulo -->
+      <div class="logo-box">
+        <a href="./index.html" class="logo-link">
+          <img src="images/logo.png" alt="Guto Ferraz" class="logo">
+        </a>
+        <p class="subtitle">Cartunista</p>
+      </div>
+
+      <!-- Banner -->
+      <div class="banner-topo">
+        <img src="images/topo_banner_site_guto.png" alt="Banner do site">
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="conteudo">
+
+    <!-- MENU VERTICAL -->
+    <nav class="menu-vertical">
+      <a href="./index.html">Início</a>
+      <a href="./cartuns.html">Cartuns</a>
+      <a href="./projetos.html">Projetos</a>
+      <a href="./sobre.html">Sobre</a>
+      <a href="./contato.html">Contato</a>
+    </nav>
+
+    <!-- GALERIA DE CARTUNS -->
+  <section class="gallery">
+  <img src="images/cartum1.png" alt="Cartum 1">
+  <img src="images/cartum2.png" alt="Cartum 2">
+  <img src="images/cartum3.png" alt="Cartum 3">
+  <img src="images/cartum4.png" alt="Cartum 4">
+</section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 · Guto Ferraz</p>
+  </footer>
+
+</body>
+</html>

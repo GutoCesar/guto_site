@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog | Guto Ferraz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reflexões, comentários e contextos sobre cartuns e ilustrações.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="topo-esquerda">
+    <div class="logo-box">
+      <a href="./index.html">
+        <img src="images/logo.png" alt="Guto Ferraz" class="logo">
+      </a>
+      <p class="subtitle">Cartunista</p>
+    </div>
+
+    <div class="banner-topo">
+      <img src="images/topo_banner_site_guto.png" alt="Banner do site">
+    </div>
+  </div>
+</header>
+
+<main class="conteudo">
+
+  <nav class="menu-vertical">
+  <a href="./index.html" class="ativo">Blog</a>
+  <a href="./projetos.html">Projetos</a>
+  <a href="./contato.html">Contato</a>
+ </nav>
+
+  <!-- POSTS SERÃO INSERIDOS VIA JS -->
+  <div class="coluna-editorial" id="posts-container"></div>
+
+</main>
+
+<footer>
+  <p>© 2026 · Guto Ferraz. Todos os direitos reservados.</p>
+</footer>
+
+<script src="posts.js"></script>
+</body>
+</html>

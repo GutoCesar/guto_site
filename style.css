@@ -1,0 +1,125 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: 'Merriweather', Georgia, serif;
+  background: #fff;
+  color: #111;
+}
+
+/* TOPO */
+.topo {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.topo-esquerda {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 120px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #555;
+  text-align: center;
+}
+
+/* BANNER */
+.banner-topo {
+  width: 950px;
+  height: 125px;
+}
+
+.banner-topo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CONTEÚDO */
+.conteudo {
+  max-width: 1200px;
+  margin: 40px auto;
+  display: flex;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+/* MENU */
+.menu-vertical {
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-vertical a {
+  text-decoration: none;
+  color: #111;
+}
+
+/* COLUNA EDITORIAL */
+.coluna-editorial {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+/* POST */
+.bloco-editorial {}
+
+.titulo-editorial {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+/* GALERIA */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 1px solid #eee;
+}
+
+.gallery-horizontal img {
+  grid-column: span 4;
+  aspect-ratio: auto;
+}
+
+/* TEXTO */
+.texto-editorial {
+  max-width: 760px;
+  margin-top: 36px;
+  line-height: 1.75;
+  color: #333;
+}
+
+.texto-editorial p {
+  margin-bottom: 16px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 50px 20px;
+  font-size: 0.85rem;
+  color: #666;
+}

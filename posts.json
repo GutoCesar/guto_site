@@ -1,0 +1,28 @@
+[
+  {
+    "titulo": "COP 30",
+    "tipoGaleria": "grid",
+    "imagens": [
+      "images/cartum1.png",
+      "images/cartum2.png",
+      "images/cartum3.png",
+      "images/cartum4.png"
+    ],
+    "texto": [
+      "A COP 30 reaparece no cenário político como um grande palco internacional onde discursos ambientais convivem com práticas contraditórias. A charge tensiona esse espaço, apontando os limites entre promessa e ação.",
+      "O humor gráfico sintetiza, em poucos quadros, um debate que costuma ser diluído em relatórios técnicos e falas institucionais extensas."
+    ]
+  },
+  {
+    "titulo": "Independência ou Morte",
+    "tipoGaleria": "horizontal",
+    "imagens": [
+      "images/tira_independencia_ou_morte_horizontal_site.png"
+    ],
+    "texto": [
+      "A tira “Independência ou Morte” tensiona a ideia de ruptura histórica, questionando a noção de emancipação como evento concluído.",
+      "O humor gráfico opera como comentário crítico, revelando permanências estruturais por trás de símbolos fundadores da nação."
+    ]
+  }
+]
+
